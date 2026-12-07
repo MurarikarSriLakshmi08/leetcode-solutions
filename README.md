@@ -59,6 +59,17 @@ This repository contains my solutions to coding problems, implemented primarily 
 | 8 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Boyer-Moore Voting |
 | 9 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers |
 | 10 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Math |
+| 11 | [Remove Duplicates from Sorted Array](https://leetcode.com/problems/remove-duplicates-from-sorted-array/) | Easy | Array, Two Pointers |
+| 12 | [Remove Duplicates from Sorted Array II](https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/) | Medium | Array, Two Pointers |
+| 13 | [Rotate Array](https://leetcode.com/problems/rotate-array/) | Medium | Array, Two Pointers |
+| 14 | [Single Number](https://leetcode.com/problems/single-number/) | Easy | Array, Bit Manipulation |
+| 15 | [Plus One](https://leetcode.com/problems/plus-one/) | Easy | Array, Math |
+| 16 | [Search Insert Position](https://leetcode.com/problems/search-insert-position/) | Easy | Array, Binary Search |
+| 17 | [Sqrt(x)](https://leetcode.com/problems/sqrtx/) | Easy | Math, Binary Search |
+| 18 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search |
+| 19 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search |
+| 20 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Array, Binary Search |
+
 
 ### 🎯 Learning Goals
 
