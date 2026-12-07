@@ -40,3 +40,33 @@ This repository contains my solutions to coding problems, implemented primarily 
 ---
 
 *Learning, practising, and improving one problem at a time!*
+
+
+
+## 📊 LeetCode Progress Tracker
+
+**10 Problems Solved | 10 Accepted | Python 3**
+
+| # | Problem | Difficulty | Topic |
+|---:|---|---|---|
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Easy | Array, Hash Map |
+| 2 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | Easy | Array, Hash Set |
+| 3 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | Easy | String, Sorting |
+| 4 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/) | Easy | String, Two Pointers |
+| 5 | [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/) | Easy | Array, Greedy |
+| 6 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/) | Medium | Array, Kadane's Algorithm |
+| 7 | [Move Zeroes](https://leetcode.com/problems/move-zeroes/) | Easy | Array, Two Pointers |
+| 8 | [Majority Element](https://leetcode.com/problems/majority-element/) | Easy | Array, Boyer-Moore Voting |
+| 9 | [Merge Sorted Array](https://leetcode.com/problems/merge-sorted-array/) | Easy | Array, Two Pointers |
+| 10 | [Missing Number](https://leetcode.com/problems/missing-number/) | Easy | Array, Math |
+
+### 🎯 Learning Goals
+
+- Strengthen Data Structures and Algorithms.
+- Improve problem-solving and logical thinking.
+- Practise efficient algorithms and complexity analysis.
+- Prepare for technical interviews and software engineering roles.
+
+**Current Goal: 25 LeetCode Problems**
+
+*Consistency is the key to progress! 🚀*
