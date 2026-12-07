@@ -68,11 +68,11 @@ This repository contains my solutions to coding problems, implemented primarily 
 | 18 | [Valid Perfect Square](https://leetcode.com/problems/valid-perfect-square/) | Easy | Math, Binary Search |
 | 19 | [Binary Search](https://leetcode.com/problems/binary-search/) | Easy | Array, Binary Search |
 | 20 | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/) | Medium | Array, Binary Search |
-| 21 | 27. Remove Element | Easy | Python | [Solution](Arrays/27_remove_element.py) |
-| 22 | 11. Container With Most Water | Medium | Python | [Solution](Arrays/11_container_with_most_water.py) |
-| 23 | 238. Product of Array Except Self | Medium | Python | [Solution](Arrays/238_product_of_array_except_self.py) |
-| 24 | 3. Longest Substring Without Repeating Characters | Medium | Python | [Solution](Arrays/3_longest_substring_without_repeating_characters.py) |
-| 25 | 15. 3Sum | Medium | Python | [Solution](Arrays/15_3sum.py) |
+| 21 | [Remove Element](https://leetcode.com/problems/remove-element/) | Easy | Array, Two Pointers |
+| 22 | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/) | Medium | Array, Two Pointers, Greedy |
+| 23 | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/) | Medium | Array, Prefix Sum |
+| 24 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window |
+| 25 | [3Sum](https://leetcode.com/problems/3sum/) | Medium | Array, Two Pointers, Sorting |
 
 
 ### 🎯 Learning Goals
