@@ -44,8 +44,7 @@ This repository contains my solutions to coding problems, implemented primarily 
 
 
 ## 📊 LeetCode Progress Tracker
-
-**10 Problems Solved | 10 Accepted | Python 3**
+**20 Problems Solved | 20 Accepted | Python 3**
 
 | # | Problem | Difficulty | Topic |
 |---:|---|---|---|
